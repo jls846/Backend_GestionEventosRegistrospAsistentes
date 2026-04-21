@@ -1,7 +1,6 @@
 package com.gestion_eventos.gestion_ventos_registro_asistentes.entities;
 
 import java.math.BigDecimal;
-import java.time.LocalDate;
 import java.time.LocalDateTime;
 
 import org.hibernate.annotations.CreationTimestamp;
@@ -45,7 +44,7 @@ public class Evento {
     private LocalDateTime fechaFin;
 
     @Column(name = "cupo_actual")
-    private Integer cupaActual = 0;
+    private Integer cupoActual = 0;
 
     @Column(name = "capacidad_maxima", nullable = false)
     private Integer capacidadMaxima;
